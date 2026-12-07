@@ -17,10 +17,32 @@ nav a{display:inline-block;padding:11px 0}
 ul,ol{padding-left:22px}
 li{margin-bottom:6px}
 summary{padding:10px 0;font-weight:bold;cursor:pointer}
+
+@media(min-width:900px){
+body{max-width:1180px;display:grid;grid-template-columns:250px minmax(0,1fr);gap:0 56px;padding:32px 32px 64px}
+header{position:sticky;top:24px;align-self:start;max-height:calc(100vh - 48px);overflow-y:auto;font-size:16px;display:flex;flex-direction:column}
+header>*{order:2}
+header p,header ul{margin:0 0 12px}
+header{scrollbar-width:thin;scrollbar-color:#333 transparent}
+header h1{order:0;font-size:26px;margin-top:0}
+nav{order:1;flex-direction:column;gap:0;margin:4px 0 16px;border-bottom:1px solid #333;padding-bottom:12px}
+nav a{padding:5px 0}
+main{max-width:720px}
+main section:first-child h2{margin-top:8px}
+}
+@media(min-width:1440px){
+body{max-width:1560px;grid-template-columns:270px minmax(0,1fr);gap:0 64px}
+main{max-width:none}
+.lists,.pair,.spoil{display:grid;gap:0 48px;align-items:start}
+.lists{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pair,.spoil{grid-template-columns:repeat(2,minmax(0,1fr))}
+.lists h2,.pair h2{margin-top:8px}
+.pair{margin-top:40px;padding-top:8px;border-top:1px solid #333}
+}
 </style>
 </head>
 <body>
-
+<header>
 <h1 id="top">Road to Doomsday</h1>
 <p>Avengers: Doomsday comes out December 18, 2026. If you stopped watching Marvel after Endgame, this covers what you need to catch up.</p>
 <p><b>How much time do you have?</b></p>
@@ -39,7 +61,11 @@ summary{padding:10px 0;font-weight:bold;cursor:pointer}
   <a href="#xmen">X-Men</a>
   <a href="#spoilers">Spoilers</a>
 </nav>
+</header>
 
+<main>
+<div class="lists">
+<section>
 <h2 id="must">Must watch (about 25 hours)</h2>
 <ol>
   <li><b>Infinity War</b> and <b>Endgame</b>. If you can, watch the Endgame Encore version (the 2026 re-release). It has new scenes that lead into Doomsday.</li>
@@ -50,7 +76,8 @@ summary{padding:10px 0;font-weight:bold;cursor:pointer}
   <li><b>Thunderbolts*</b>. The new team, who are in Doomsday.</li>
   <li><b>The Fantastic Four: First Steps</b>. Doom's first appearance.</li>
 </ol>
-
+</section>
+<section>
 <h2 id="good">If you have time</h2>
 <ul>
   <li><b>WandaVision</b>, then <b>VisionQuest</b>. The VisionQuest end scene matters a lot.</li>
@@ -61,7 +88,8 @@ summary{padding:10px 0;font-weight:bold;cursor:pointer}
   <li><b>Wakanda Forever</b></li>
   <li><b>Black Widow</b>. Yelena's backstory before Thunderbolts.</li>
 </ul>
-
+</section>
+<section>
 <h2 id="skip">Skip</h2>
 <ul>
   <li><b>Eternals</b>. Not connected to Doomsday.</li>
@@ -69,7 +97,10 @@ summary{padding:10px 0;font-weight:bold;cursor:pointer}
   <li><b>Thor: Love and Thunder</b>. The only thing you need: Thor is now raising a girl named Love.</li>
   <li>Most of the other Disney+ shows (Secret Invasion, Echo, Moon Knight, She-Hulk, Hawkeye, Ms. Marvel, Ironheart, Daredevil). Some are good, but none of them matter here.</li>
 </ul>
-
+</section>
+</div>
+<div class="pair">
+<section>
 <h2 id="recaps">Recaps</h2>
 <p>If you don't have time to watch everything. Instagram may ask you to log in.</p>
 <p><b>Short:</b></p>
@@ -87,7 +118,8 @@ summary{padding:10px 0;font-weight:bold;cursor:pointer}
   <li><a href="https://www.youtube.com/playlist?list=PLFmvU1FmZl3A">Before Doomsday playlist</a> (YouTube, Moviera, 8 videos including a long X-Men one)</li>
   <li><a href="https://www.instagram.com/p/DgTefhVvjAo/">VisionQuest recap</a> (Instagram reel by jordan.dripxz)</li>
 </ul>
-
+</section>
+<section>
 <h2 id="xmen">X-Men</h2>
 <p>The original Fox X-Men cast is back: Patrick Stewart, Ian McKellen, Cyclops, Mystique, Nightcrawler, Beast, and Channing Tatum as Gambit. Watch the movies with that cast:</p>
 <ul>
@@ -97,10 +129,13 @@ summary{padding:10px 0;font-weight:bold;cursor:pointer}
   <li>Optional: <b>The Last Stand</b> (weaker) and <b>Logan</b> (very good, and it helps with Deadpool &amp; Wolverine)</li>
 </ul>
 <p>You can skip First Class, Apocalypse and Dark Phoenix. Those have the younger cast, who aren't in Doomsday. There's also <a href="https://www.instagram.com/p/DgflcjOS3nV/">this X-Men reel</a> (Instagram, asimrecoding) if you want the short version.</p>
-
+</section>
+</div>
+<section>
 <h2 id="spoilers">Spoilers</h2>
 <p>Everything below has spoilers. Tap a heading to open it. The 2026 details (Encore, VisionQuest, Brand New Day) come from news articles, and some of them started as leaks.</p>
 
+<div class="spoil">
 <details>
 <summary>The full story so far</summary>
 
@@ -279,8 +314,10 @@ summary{padding:10px 0;font-weight:bold;cursor:pointer}
 <p><b>TVA:</b> the organization that polices time. It used to delete branches. With Loki on the throne, it now looks after all of them.</p>
 <p><a href="#top">Back to top</a></p>
 </details>
-
+</div>
+</section>
 <p><a href="#top">Back to top</a></p>
+</main>
 
 </body>
 </html>
